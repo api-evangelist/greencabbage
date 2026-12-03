@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Green Cabbage provides AI‑agentic procurement intelligence, delivering real‑time market data, expert analysis, and actionable strategies to help businesses reduce costs, mitigate risk, and accelerate decision‑making across the entire procurement lifecycle. Their Harvest platform combines data insights, negotiation tools, and compliance guidance, offering modules for spend management, supplier trends, contract optimization, and training, serving enterprises worldwide.
+Green Cabbage provides procurement intelligence and AI‑driven market data platforms that help enterprises turn procurement into a competitive advantage. Their Harvest platform aggregates real‑time supplier information, pricing trends, and contract risk insights, offering tools for due‑diligence, spend analysis, and strategic sourcing across multiple categories.
 
 **Areas:** Procurement · Intelligence · Supplier Intelligence · Commercial Intelligence · Renewals · Invoice Automation · Training
 
